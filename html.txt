@@ -37,7 +37,7 @@
   </section>
 
   <footer>
-    <p>&copy; 2025 Alankar Laundry Service</p>
+    <p>&copy; 2026 Alankar Laundry Service</p>
   </footer>
 </body>
 </html>
